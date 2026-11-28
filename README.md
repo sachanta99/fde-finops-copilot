@@ -105,7 +105,7 @@ parsed statement line and every ledger total against it, to the cent.
 ## Development
 
 ```bash
-uv run pytest            # 67 tests: ingestion vs ground truth, SQL guard, sandbox escapes,
+uv run pytest            # 68 tests: ingestion vs ground truth, SQL guard, sandbox escapes,
                          # number guard, approvals, restart path, audit tampering, API, model path
 uv run ruff check . && uv run ruff format --check . && uv run mypy
 cd web && npx tsc --noEmit && npx next build
@@ -113,7 +113,8 @@ cd web && npx tsc --noEmit && npx next build
 
 The model path is tested with PydanticAI's `TestModel` and `FunctionModel`: fabricated figures
 are rejected and retried, a failing SQL step triggers one re-plan, an outage is recorded with the
-key redacted. CI runs everything on Python 3.11 to 3.13 plus the web build.
+key redacted and answered by the offline planner, and a no-credit or bad-key error pauses model
+calls for five minutes. CI runs everything on Python 3.11 to 3.13 plus the web build.
 
 ## Limitations
 
