@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import io
 import tempfile
+import threading
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -25,6 +26,26 @@ from .ingest import ingest_path
 from .models import ActionView, RunView
 from .sample_data import generate
 from .sandbox import backend_name
+
+_PDFIUM_LOCK = threading.Lock()  # PDFium is not thread-safe; concurrent renders crash the process
+_PAGE_CACHE: dict[tuple[str, float, int], bytes] = {}
+
+
+def render_page(path: Path, page: int) -> bytes:
+    key = (str(path), path.stat().st_mtime, page)
+    with _PDFIUM_LOCK:
+        if key not in _PAGE_CACHE:
+            import pypdfium2 as pdfium
+
+            pdf = pdfium.PdfDocument(str(path))
+            try:
+                img = pdf[page - 1].render(scale=1.6).to_pil()
+            finally:
+                pdf.close()
+            buf = io.BytesIO()
+            img.save(buf, format="PNG")
+            _PAGE_CACHE[key] = buf.getvalue()
+        return _PAGE_CACHE[key]
 
 
 class AskRequest(BaseModel):
@@ -123,13 +144,9 @@ def create_app(settings: Settings | None = None, copilot: Copilot | None = None)
         path = files_dir() / rows[0]["filename"]
         if not path.is_file():
             raise HTTPException(404, "PDF file is not available on this server")
-        import pypdfium2 as pdfium
-
-        pdf = pdfium.PdfDocument(str(path))
-        img = pdf[page - 1].render(scale=1.6).to_pil()
-        buf = io.BytesIO()
-        img.save(buf, format="PNG")
-        return Response(buf.getvalue(), media_type="image/png")
+        return Response(
+            render_page(path, page), media_type="image/png", headers={"Cache-Control": "max-age=3600"}
+        )
 
     @app.get("/api/ledger/rows")
     def ledger_rows(doc_id: str, rows: str) -> list[dict[str, Any]]:

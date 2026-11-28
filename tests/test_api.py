@@ -54,3 +54,18 @@ def test_upload_rejects_other_file_types():
         r = c.post("/api/ingest", files={"files": ("notes.txt", b"hello", "text/plain")})
         assert r.status_code == 400
         assert c.post("/api/ask", json={"question": "x"}).status_code == 422
+
+
+def test_parallel_page_renders_do_not_crash(tmp_path):
+    """PDFium is not thread-safe: concurrent renders used to kill the server process."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    from finops_copilot.api import render_page
+    from finops_copilot.sample_data import generate
+
+    generate(tmp_path)
+    pdfs = sorted(tmp_path.glob("*.pdf"))
+    jobs = [(p, 1) for p in pdfs] * 6 + [(pdfs[2], 2)] * 6
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        out = list(pool.map(lambda a: render_page(*a), jobs))
+    assert all(png[:4] == b"\x89PNG" for png in out)
