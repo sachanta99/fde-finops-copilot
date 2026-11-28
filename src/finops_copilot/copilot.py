@@ -14,6 +14,7 @@ Every step is written to the hash-chained audit log.
 from __future__ import annotations
 
 import json
+import time
 import uuid
 from typing import Any, Literal, TypedDict
 
@@ -26,12 +27,13 @@ from . import audit
 from .figures import check_answer
 from .llm import describe_error
 from .models import ActionView, Answer, AnswerDraft, GuardIssue, Plan, RunView, StepResult
-from .planning import Composer, Planner, TemplateComposer
+from .planning import Composer, Planner, RulePlanner, TemplateComposer
 from .sandbox import run_python
 from .sqltool import SQLRejected, run_sql
 from .store import Store
 
 MAX_REPAIRS = 1
+MODEL_COOLDOWN_S = 300.0
 
 
 class State(TypedDict, total=False):
@@ -116,7 +118,23 @@ class Copilot:
         self.planner = planner
         self.composer = composer
         self.template = TemplateComposer()
+        self.fallback = RulePlanner(store)
+        self._model_down_until = 0.0
         self.graph = self._build()
+
+    @property
+    def uses_model(self) -> bool:
+        return not isinstance(self.planner, RulePlanner)
+
+    def model_available(self) -> bool:
+        return self.uses_model and time.monotonic() >= self._model_down_until
+
+    def _model_failed(self, exc: BaseException) -> None:
+        """Errors that will not fix themselves (no credit, bad key) pause model calls for a while,
+        so every question does not wait on a call that is bound to fail."""
+        text = f"{type(exc).__name__} {exc}".lower()
+        if any(k in text for k in ("quota", "credit balance", "401", "403", "authentication", "permission")):
+            self._model_down_until = time.monotonic() + MODEL_COOLDOWN_S
 
     # ----- graph -----
 
@@ -129,13 +147,24 @@ class Copilot:
                 bad = [s for s in state["steps"] if not s.ok]
                 feedback = "\n".join(f"{s.id} ({s.kind}) failed: {s.error}\nCode:\n{s.code}" for s in bad)
             errors = list(state.get("errors", []))
-            try:
-                plan = self.planner.plan(state["question"], store.describe(), feedback)
-            except Exception as exc:  # model or network failure
-                errors.append(f"planner: {describe_error(exc)}")
-                plan = state.get("plan") or Plan(
-                    steps=[], planner=self.planner.name, note="The planner failed; see errors."
+            plan: Plan | None = None
+            if self.uses_model and not self.model_available() and not feedback:
+                errors.append(
+                    "planner: model unavailable (recent quota or authentication error); "
+                    "using the offline planner"
                 )
+            else:
+                try:
+                    plan = self.planner.plan(state["question"], store.describe(), feedback)
+                except Exception as exc:  # model or network failure
+                    errors.append(f"planner: {describe_error(exc)}")
+                    self._model_failed(exc)
+            if plan is None:
+                if feedback and state.get("plan"):
+                    plan = state["plan"]  # a failed repair keeps the original plan and its errors
+                else:
+                    plan = self.fallback.plan(state["question"], store.describe())
+                    plan.planner = f"{self.fallback.name} - fallback" if self.uses_model else plan.planner
             audit.append(
                 store,
                 "plan_created",
@@ -158,7 +187,9 @@ class Copilot:
         def after_execute(state: State) -> Literal["plan", "compose"]:
             failed = any(not s.ok for s in state["steps"])
             can_repair = (
-                not isinstance(self.planner, RulePlannerType) and state.get("repairs", 0) < MAX_REPAIRS
+                self.model_available()
+                and state["plan"].planner == self.planner.name
+                and state.get("repairs", 0) < MAX_REPAIRS
             )
             return "plan" if failed and can_repair else "compose"
 
@@ -168,13 +199,15 @@ class Copilot:
             rejected: list[list[GuardIssue]] = []
             attempts = 0
             feedback = None
-            if not isinstance(self.composer, TemplateComposer) and steps:
+            use_model = not isinstance(self.composer, TemplateComposer) and self.model_available()
+            if use_model and steps and not (plan.template and plan.planner != self.planner.name):
                 for _ in range(2):
                     attempts += 1
                     try:
                         draft = self.composer.compose(q, plan, steps, feedback)
                     except Exception as exc:
                         errors.append(f"composer: {describe_error(exc)}")
+                        self._model_failed(exc)
                         break
                     issues = check_answer(draft.text, steps)
                     if not issues:
@@ -455,6 +488,3 @@ def apply_decisions(store: Store, run_id: str, decisions: dict[str, str]) -> Non
             amount_usd=p["amount_usd"],
             approved_by=a[0]["reviewer"],
         )
-
-
-from .planning import RulePlanner as RulePlannerType  # noqa: E402  (used in after_execute)

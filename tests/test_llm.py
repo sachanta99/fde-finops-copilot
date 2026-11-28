@@ -90,8 +90,29 @@ def test_model_outage_is_recorded_and_answered_safely(store):
 
     c = Copilot(store, LLMPlanner(FunctionModel(down), "test"), LLMComposer(FunctionModel(down), "test"))
     run = c.ask("What was revenue in Q3?")
-    assert run.steps == [] and "planner: RuntimeError" in (run.error or "")
-    assert "secret" not in (run.error or "")
+    # The offline planner takes over, so the user still gets a correct, cited answer.
+    assert run.planner.endswith("fallback") and run.steps[0].ok and "$58.55M [S1]" in run.answer.text
+    assert "planner: RuntimeError" in (run.error or "") and "secret" not in (run.error or "")
+    assert c.model_available()  # a transient error does not pause the model
+
+
+def test_no_credit_pauses_model_calls(store):
+    calls = {"n": 0}
+
+    def no_credit(messages, info):
+        calls["n"] += 1
+        raise RuntimeError("status_code: 400, Your credit balance is too low to access the Anthropic API.")
+
+    c = Copilot(
+        store, LLMPlanner(FunctionModel(no_credit), "test"), LLMComposer(FunctionModel(no_credit), "test")
+    )
+    first = c.ask("What was revenue in Q3?")
+    assert "credit balance" in (first.error or "") and first.answer and "$58.55M" in first.answer.text
+    assert not c.model_available()
+    n = calls["n"]
+    second = c.ask("Gross margin by quarter")
+    assert calls["n"] == n  # no doomed model call while paused
+    assert "model unavailable" in (second.error or "") and second.steps[-1].ok
 
 
 def test_settings_choose_provider(monkeypatch, tmp_path):

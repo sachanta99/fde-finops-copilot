@@ -40,6 +40,8 @@ def print_run(run: RunView) -> None:
             f"for {p['period']}: {p['memo']}"
         )
     print(f"\n  run {run.run_id} · {run.status} · planner: {run.planner}")
+    if run.error and run.answer:
+        print(f"  note: {run.error[:300]}")
 
 
 def main(argv: list[str] | None = None) -> int:
