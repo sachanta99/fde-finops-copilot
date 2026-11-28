@@ -1,0 +1,11 @@
+account,account_name,line_key
+4000,Product revenue,product_revenue
+4100,Services revenue,services_revenue
+5000,Cost of revenue,cost_of_revenue
+6100,R&D salaries,research_development
+6150,Cloud hosting,research_development
+6210,Advertising,sales_marketing
+6220,Sales commissions,sales_marketing
+6310,Software subscriptions,general_administrative
+6320,Travel,general_administrative
+6330,Professional fees,general_administrative

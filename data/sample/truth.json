@@ -1,0 +1,156 @@
+{
+ "company": "Northwind Robotics, Inc.",
+ "units": "statement in USD thousands; ledger in USD",
+ "quarters": {
+  "2026Q1": {
+   "label": "Q1 FY2026",
+   "period_end": "2026-03-31",
+   "statement_k": {
+    "product_revenue": 41200,
+    "services_revenue": 12300,
+    "total_revenue": 53500,
+    "cost_of_revenue": 22288,
+    "gross_profit": 31212,
+    "research_development": 9684,
+    "sales_marketing": 8667,
+    "general_administrative": 5029,
+    "total_operating_expenses": 23380,
+    "operating_income": 7832,
+    "other_income": -310,
+    "pretax_income": 7522,
+    "income_tax": 1580,
+    "net_income": 5942,
+    "eps_diluted": 0.14
+   },
+   "ledger_by_account_usd": {
+    "6100": 7553520.0,
+    "4100": 12300000.0,
+    "5000": 22288000.0,
+    "6320": 754350.0,
+    "6150": 2130480.0,
+    "6310": 1508700.0,
+    "6330": 2765950.0,
+    "6220": 5633550.0,
+    "6210": 3033450.0,
+    "4000": 41200000.0
+   },
+   "ledger_entries": 134,
+   "junk_rows": 0
+  },
+  "2026Q2": {
+   "label": "Q2 FY2026",
+   "period_end": "2026-06-30",
+   "statement_k": {
+    "product_revenue": 42889,
+    "services_revenue": 13075,
+    "total_revenue": 55964,
+    "cost_of_revenue": 23282,
+    "gross_profit": 32682,
+    "research_development": 10129,
+    "sales_marketing": 9066,
+    "general_administrative": 5261,
+    "total_operating_expenses": 24456,
+    "operating_income": 8226,
+    "other_income": -295,
+    "pretax_income": 7931,
+    "income_tax": 1666,
+    "net_income": 6265,
+    "eps_diluted": 0.15
+   },
+   "ledger_by_account_usd": {
+    "6330": 2893550.0,
+    "6100": 7900620.0,
+    "4100": 13075000.0,
+    "5000": 23282000.0,
+    "6210": 3173100.0,
+    "6150": 2228380.0,
+    "6310": 1578300.0,
+    "6320": 789150.0,
+    "6220": 5892900.0,
+    "4000": 42889000.0
+   },
+   "ledger_entries": 130,
+   "junk_rows": 6
+  },
+  "2026Q3": {
+   "label": "Q3 FY2026",
+   "period_end": "2026-09-30",
+   "statement_k": {
+    "product_revenue": 44648,
+    "services_revenue": 13899,
+    "total_revenue": 58547,
+    "cost_of_revenue": 24323,
+    "gross_profit": 34224,
+    "research_development": 10597,
+    "sales_marketing": 9485,
+    "general_administrative": 5503,
+    "total_operating_expenses": 25585,
+    "operating_income": 8639,
+    "other_income": 0,
+    "pretax_income": 8639,
+    "income_tax": 1814,
+    "net_income": 6825,
+    "eps_diluted": 0.17
+   },
+   "ledger_by_account_usd": {
+    "5000": 24323000.0,
+    "6150": 2331340.0,
+    "6310": 1650900.0,
+    "4100": 13659000.0,
+    "6330": 3026650.0,
+    "6100": 8265660.0,
+    "6220": 6165250.0,
+    "6320": 825450.0,
+    "6210": 3319750.0,
+    "4000": 44648000.0
+   },
+   "ledger_entries": 134,
+   "junk_rows": 1
+  },
+  "2026Q4": {
+   "label": "Q4 FY2026",
+   "period_end": "2026-12-31",
+   "statement_k": {
+    "product_revenue": 46478,
+    "services_revenue": 14774,
+    "total_revenue": 61252,
+    "cost_of_revenue": 25411,
+    "gross_profit": 35841,
+    "research_development": 11087,
+    "sales_marketing": 9923,
+    "general_administrative": 5758,
+    "total_operating_expenses": 26768,
+    "operating_income": 9073,
+    "other_income": -262,
+    "pretax_income": 8811,
+    "income_tax": 1850,
+    "net_income": 6961,
+    "eps_diluted": 0.17
+   },
+   "ledger_by_account_usd": {
+    "6100": 8647860.0,
+    "6210": 3473050.0,
+    "6330": 3166900.0,
+    "6320": 863700.0,
+    "4000": 46478000.0,
+    "5000": 25411000.0,
+    "4100": 14774000.0,
+    "6310": 1727400.0,
+    "6220": 6449950.0,
+    "6150": 2439140.0
+   },
+   "ledger_entries": 158,
+   "junk_rows": 0
+  }
+ },
+ "reconciliation_breaks": [
+  {
+   "quarter": "2026Q3",
+   "line": "services_revenue",
+   "account": "4100",
+   "reported_usd": 13899000,
+   "ledger_usd": 13659000.0,
+   "difference_usd": 240000.0
+  }
+ ]
+}
