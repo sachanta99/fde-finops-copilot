@@ -1,0 +1,137 @@
+Date,Account,Account Name,Dept,Vendor,Memo,Debit,Credit
+05/08/2026,6330,Professional fees ,G&A,KPMG LLP,Professional fees 2026Q2,26890.35,
+04/05/2026,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,"2,511,935.54",
+2026-04-26,4100,Services revenue ,Sales,Customer invoices,Services revenue 2026Q2,,"$353,643.05"
+06/06/2026,5000,Cost of revenue ,Operations,Allied Components,Cost of revenue 2026Q2,408947.74,
+04/15/2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,247959.19,
+2026-05-13,6150,Cloud hosting ,Engineering,AWS,Cloud hosting 2026Q2,"$10,015.07",
+03-Apr-2026,6310,Software subscriptions ,G&A,salesforce.com,Software subscriptions 2026Q2,"156,807.66",
+21-Apr-2026,6320,Travel ,G&A,Café Lumière,Travel 2026Q2,"$115,857.50",
+06/18/2026,6320,Travel ,G&A,Uber,Travel 2026Q2,52460.47,
+05/30/2026,6210,Advertising ,Marketing,Trade Show Partners LLC,Advertising 2026Q2,173803.10,
+2026-06-09,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,800184.51,
+08-Apr-2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,1662204.86
+05/29/2026,6210,Advertising ,Marketing,Google Ads,Advertising 2026Q2,"$266,733.80",
+05/31/2026,6310,Software subscriptions ,G&A,Salesforce,Software subscriptions 2026Q2,"74,160.87",
+10-Jun-2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,141184.95,
+05/17/2026,4100,Services revenue ,Sales,Customer invoices,Services revenue 2026Q2,,261048.54
+04/09/2026,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,128933.58,
+2026-04-15,6150,Cloud hosting ,Engineering,Google Cloud,Cloud hosting 2026Q2,"$197,098.05",
+21-Apr-2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"$10,618,396.94"
+06/05/2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"618,292.76"
+22-Apr-2026,6330,Professional fees ,G&A,Baker & Lane LLP,Professional fees 2026Q2,"339,559.50",
+04/20/2026,6320,Travel ,G&A,Café Lumière,Travel 2026Q2,"$28,464.12",
+16-May-2026,6210,Advertising ,Marketing,Trade Show Partners LLC,Advertising 2026Q2,48458.85,
+13-May-2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"$2,507,294.74"
+10-May-2026,6150,Cloud hosting ,Engineering,Google Cloud,Cloud hosting 2026Q2,12393.67,
+04/12/2026,4100,Services revenue ,Sales,Customer invoices,Services revenue 2026Q2,,"256,395.17"
+15-Apr-2026,6320,Travel ,G&A,Café Lumière,Travel 2026Q2,2022.83,
+05/03/2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,"$103,100.04",
+04/25/2026,6210,Advertising ,Marketing,Trade Show Partners LLC,Advertising 2026Q2,"$33,388.91",
+06/11/2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,"339,423.84",
+04/23/2026,6320,Travel ,G&A,Café Lumière,Travel 2026Q2,"$31,295.46",
+01-Apr-2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,139973.93,
+07-May-2026,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,"$78,413.45",
+2026-05-10,6320,Travel ,G&A,Delta Air Lines,Travel 2026Q2,"8,547.47",
+10-Apr-2026,6310,Software subscriptions ,G&A,Salesforce,Software subscriptions 2026Q2,"399,838.50",
+05/16/2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"560,694.31"
+2026-05-08,6330,Professional fees ,G&A,Northbridge Consulting,Professional fees 2026Q2,"126,112.87",
+2026-06-15,6320,Travel ,G&A,Delta Air Lines,Travel 2026Q2,"$133,286.96",
+2026-05-30,6310,Software subscriptions ,G&A,Atlassian,Software subscriptions 2026Q2,18515.64,
+02-Jun-2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"$2,303,939.94"
+11-Apr-2026,4100,Services revenue ,Sales,Support contracts,Services revenue 2026Q2,,"2,818,119.92"
+28-Apr-2026,6330,Professional fees ,G&A,Northbridge Consulting,Professional fees 2026Q2,"568,742.71",
+2026-05-10,4100,Services revenue ,Sales,Support contracts,Services revenue 2026Q2,,"$617,757.54"
+06/02/2026,5000,Cost of revenue ,Operations,Precision Motors Co.,Cost of revenue 2026Q2,"$5,319,302.47",
+08-Jun-2026,6330,Professional fees ,G&A,KPMG LLP,Professional fees 2026Q2,"126,445.97",
+24-May-2026,6150,Cloud hosting ,Engineering,Amazon Web Services,Cloud hosting 2026Q2,"50,419.40",
+15-May-2026,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,"1,890,094.43",
+10-Apr-2026,6150,Cloud hosting ,Engineering,Amazon Web Services,Cloud hosting 2026Q2,"48,950.41",
+04/13/2026,6330,Professional fees ,G&A,Baker & Lane LLP,Professional fees 2026Q2,324512.10,
+02-May-2026,6320,Travel ,G&A,Uber,Travel 2026Q2,"26,179.93",
+16-May-2026,5000,Cost of revenue ,Operations,Allied Components,Cost of revenue 2026Q2,"1,420,552.63",
+02-May-2026,6320,Travel ,G&A,Café Lumière,Travel 2026Q2,"19,187.71",
+06/28/2026,6330,Professional fees ,G&A,Northbridge Consulting,Professional fees 2026Q2,"127,165.20",
+05/28/2026,6210,Advertising ,Marketing,Trade Show Partners LLC,Advertising 2026Q2,474045.66,
+17-Apr-2026,6320,Travel ,G&A,Delta Air Lines,Travel 2026Q2,"31,649.20",
+04/19/2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"8,971,414.01"
+2026-04-20,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"9,764,399.99"
+05/06/2026,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,"766,597.67",
+2026-05-03,6320,Travel ,G&A,Delta Air Lines,Travel 2026Q2,"19,182.86",
+2026-04-25,4100,Services revenue ,Sales,Support contracts,Services revenue 2026Q2,,"$2,454,452.38"
+06/08/2026,4100,Services revenue ,Sales,Support contracts,Services revenue 2026Q2,,"$1,933,891.45"
+30-May-2026,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,"$846,407.43",
+2026-06-12,6310,Software subscriptions ,G&A,Salesforce,Software subscriptions 2026Q2,74272.58,
+06/26/2026,4100,Services revenue ,Sales,Customer invoices,Services revenue 2026Q2,,"1,084,273.74"
+05/24/2026,6210,Advertising ,Marketing,Google Ads,Advertising 2026Q2,"97,287.93",
+27-May-2026,6150,Cloud hosting ,Engineering,AWS,Cloud hosting 2026Q2,"170,362.01",
+2026-05-09,6330,Professional fees ,G&A,Northbridge Consulting,Professional fees 2026Q2,"10,032.82",
+2026-06-18,6330,Professional fees ,G&A,Northbridge Consulting,Professional fees 2026Q2,386.25,
+2026-04-14,5000,Cost of revenue ,Operations,Precision Motors Co.,Cost of revenue 2026Q2,789637.36,
+2026-05-19,5000,Cost of revenue ,Operations,FreightWay Logistics,Cost of revenue 2026Q2,3361783.97,
+25-May-2026,4100,Services revenue ,Sales,Support contracts,Services revenue 2026Q2,,1470151.07
+09-Jun-2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"744,745.31"
+05/22/2026,6150,Cloud hosting ,Engineering,AWS,Cloud hosting 2026Q2,"$35,686.95",
+27-May-2026,6320,Travel ,G&A,Uber,Travel 2026Q2,73073.45,
+16-Jun-2026,6320,Travel ,G&A,Marriott,Travel 2026Q2,"$83,494.96",
+21-Jun-2026,5000,Cost of revenue ,Operations,FreightWay Logistics,Cost of revenue 2026Q2,"$2,813,282.69",
+2026-06-05,6150,Cloud hosting ,Engineering,aws ,Cloud hosting 2026Q2,"$78,295.83",
+2026-05-30,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,"2,764,929.90",
+06/03/2026,6150,Cloud hosting ,Engineering,AWS,Cloud hosting 2026Q2,16147.76,
+2026-04-30,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,130913.74,
+2026-06-01,6150,Cloud hosting ,Engineering,Amazon Web Services,Cloud hosting 2026Q2,"$150,690.70",
+2026-05-09,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,4305948.64
+23-Apr-2026,6310,Software subscriptions ,G&A,Slack Technologies,Software subscriptions 2026Q2,"$86,116.05",
+04/05/2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,"$212,566.32",
+2026-06-16,6150,Cloud hosting ,Engineering,AWS,Cloud hosting 2026Q2,232929.71,
+04-Jun-2026,6310,Software subscriptions ,G&A,salesforce.com,Software subscriptions 2026Q2,"43,789.76",
+2026-05-30,6150,Cloud hosting ,Engineering,AWS,Cloud hosting 2026Q2,"$122,592.27",
+06/07/2026,6210,Advertising ,Marketing,Google Ads,Advertising 2026Q2,"141,045.92",
+12-May-2026,6330,Professional fees ,G&A,Baker & Lane LLP,Professional fees 2026Q2,"146,902.28",
+06/18/2026,6330,Professional fees ,G&A,Northbridge Consulting,Professional fees 2026Q2,"$150,198.64",
+2026-06-15,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,1179263.72,
+04/04/2026,6320,Travel ,G&A,Uber,Travel 2026Q2,"34,602.04",
+06/30/2026,6210,Advertising ,Marketing,Trade Show Partners LLC,Advertising 2026Q2,80622.63,
+10-Jun-2026,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,"$829,488.78",
+28-Jun-2026,6330,Professional fees ,G&A,KPMG LLP,Professional fees 2026Q2,372941.18,
+11-Jun-2026,5000,Cost of revenue ,Operations,Precision Motors Co.,Cost of revenue 2026Q2,"3,354,815.27",
+2026-06-15,6150,Cloud hosting ,Engineering,Google Cloud,Cloud hosting 2026Q2,232982.79,
+22-May-2026,6330,Professional fees ,G&A,Baker & Lane LLP,Professional fees 2026Q2,"122,393.94",
+06/25/2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,"7,205.36",
+01-May-2026,6150,Cloud hosting ,Engineering,aws ,Cloud hosting 2026Q2,"52,629.92",
+2026-05-21,6330,Professional fees ,G&A,Baker & Lane LLP,Professional fees 2026Q2,$886.64,
+06/23/2026,6210,Advertising ,Marketing,Google Ads,Advertising 2026Q2,24010.86,
+2026-06-16,6330,Professional fees ,G&A,KPMG LLP,Professional fees 2026Q2,152133.95,
+2026-05-20,6330,Professional fees ,G&A,Baker & Lane LLP,Professional fees 2026Q2,"135,482.85",
+20-May-2026,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,"403,904.27",
+31-May-2026,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,"624,980.99",
+2026-05-31,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"$791,385.99"
+05/22/2026,6310,Software subscriptions ,G&A,salesforce.com,Software subscriptions 2026Q2,155505.07,
+04-May-2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,130105.02,
+2026-06-03,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,"389,315.50",
+2026-06-02,6150,Cloud hosting ,Engineering,AWS,Cloud hosting 2026Q2,40458.22,
+06/07/2026,6150,Cloud hosting ,Engineering,Google Cloud,Cloud hosting 2026Q2,"217,984.38",
+06/11/2026,4100,Services revenue ,Sales,Support contracts,Services revenue 2026Q2,,285142.73
+2026-06-20,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,"94,464.36",
+04/22/2026,6310,Software subscriptions ,G&A,Salesforce,Software subscriptions 2026Q2,40616.23,
+20-May-2026,6150,Cloud hosting ,Engineering,Amazon Web Services,Cloud hosting 2026Q2,"$558,742.86",
+04/19/2026,6320,Travel ,G&A,Café Lumière,Travel 2026Q2,106554.86,
+2026-04-15,4100,Services revenue ,Sales,Customer invoices,Services revenue 2026Q2,,"$221,015.71"
+06/22/2026,6330,Professional fees ,G&A,Northbridge Consulting,Professional fees 2026Q2,27181.60,
+2026-05-05,5000,Cost of revenue ,Operations,Allied Components,Cost of revenue 2026Q2,"5,813,677.87",
+15-Apr-2026,6320,Travel ,G&A,Delta Air Lines,Travel 2026Q2,"23,290.18",
+2026-04-10,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,"$274,673.13",
+2026-06-27,6310,Software subscriptions ,G&A,salesforce.com,Software subscriptions 2026Q2,"$308,026.52",
+2026-05-30,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,"$40,282.51"
+12-Jun-2026,6100,R&D salaries ,Engineering,Payroll - Engineering,R&D salaries 2026Q2,"173,483.36",
+2026-05-18,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,"146,912.25",
+2026-04-27,4100,Services revenue ,Sales,Support contracts,Services revenue 2026Q2,,1319108.70
+26-Apr-2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,270807.08,
+04-Apr-2026,6330,Professional fees ,G&A,Baker & Lane LLP,Professional fees 2026Q2,"135,581.15",
+06/22/2026,6310,Software subscriptions ,G&A,Salesforce,Software subscriptions 2026Q2,220651.12,
+2026-06-09,6220,Sales commissions ,Marketing,Payroll - Commissions,Sales commissions 2026Q2,800184.51,
+08-Apr-2026,4000,Product revenue ,Sales,Customer invoices,Product revenue 2026Q2,,1662204.86
+05/29/2026,6210,Advertising ,Marketing,Google Ads,Advertising 2026Q2,"$266,733.80",
+05/31/2026,6310,Software subscriptions ,G&A,Salesforce,Software subscriptions 2026Q2,"74,160.87",
+10-Jun-2026,6210,Advertising ,Marketing,LinkedIn Ads,Advertising 2026Q2,141184.95,
+05/17/2026,4100,Services revenue ,Sales,Customer invoices,Services revenue 2026Q2,,261048.54
